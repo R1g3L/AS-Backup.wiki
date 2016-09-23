@@ -1,4 +1,7 @@
-All'interno della repo si trova il file di configurazione AS-Backup.exe.config:<br/><br/>
+# AS-Backup
+
+All'interno della repo si trova il file di configurazione AS-Backup.exe.config:<br/>
+>
 <b>sourceFoldereDreams:</b> percorso file sorgenti di eDreams<br/>
 <b>destinationFoldereDreams:</b> percorso di destinazione dove verranno salvati i file rinominati di eDreams<br/>
 <b>filtereDreams:</b> estensione file eDreams (es. value="DGEN-*.txt")<br/>
